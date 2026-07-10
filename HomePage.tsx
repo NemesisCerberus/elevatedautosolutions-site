@@ -643,6 +643,39 @@ const HomePage: React.FC<HomePageProps> = ({ navigateToPage }) => {
               </div>
             </div>
 
+            {/* — Devin Mitchell — */}
+            <div style={{
+              background: 'var(--navy-card)',
+              border: '2px solid var(--border-subtle)',
+              borderRadius: '20px',
+              padding: '40px',
+              boxShadow: 'var(--shadow-soft)',
+            }}>
+              <div style={{ marginBottom: '24px' }}>
+                <span style={{
+                  display: 'inline-block',
+                  fontSize: '12px',
+                  fontWeight: 700,
+                  color: 'var(--primary-blue)',
+                  background: 'rgba(59,130,246,0.1)',
+                  border: '1px solid rgba(59,130,246,0.3)',
+                  borderRadius: '20px',
+                  padding: '4px 14px',
+                  letterSpacing: '1px',
+                  textTransform: 'uppercase'
+                }}>ShopCommand&trade; Industry</span>
+              </div>
+              <div style={{ fontSize: '15px', color: 'var(--text-secondary)', lineHeight: 1.9, fontStyle: 'italic', display: 'flex', flexDirection: 'column', gap: '16px', marginBottom: '28px' }}>
+                <p style={{ margin: 0 }}>
+                  <span style={{ color: 'var(--primary-blue)', fontFamily: 'Georgia, serif', fontSize: '1.4em', lineHeight: 0, verticalAlign: '-0.3em', marginRight: '2px' }}>&ldquo;</span>BayAssist has quickly become my go-to while I’m building my diagnostic skills. It helps point me in the right direction during diagnosis, and Story Assist makes my inspections more professional and easier for customers to understand. It’s a true win-win.<span style={{ color: 'var(--primary-blue)', fontFamily: 'Georgia, serif', fontSize: '1.4em', lineHeight: 0, verticalAlign: '-0.3em', marginLeft: '2px' }}>&rdquo;</span>
+                </p>
+              </div>
+              <div style={{ borderTop: '1px solid var(--border-subtle)', paddingTop: '20px' }}>
+                <p style={{ fontSize: '16px', fontWeight: 800, color: 'var(--text-primary)', margin: '0 0 4px' }}>Devin Mitchell</p>
+                <p style={{ fontSize: '14px', color: 'var(--accent-cyan)', fontWeight: 600, margin: 0 }}>ShopCommand Industry User</p>
+              </div>
+            </div>
+
             {/* Add additional product testimonial cards here */}
 
           </div>

@@ -115,10 +115,10 @@ const HomePage: React.FC<HomePageProps> = ({ navigateToPage }) => {
                   <ShopCommand /> Educator
                 </h3>
                 <p style={{ fontSize: '18px', color: 'var(--text-secondary)', lineHeight: 1.8 }}>
-                  The AI-powered command center for automotive instructors. 12 integrated tools covering every part of the teaching workflow — from lesson creation to assessment to program management.
+                  The AI-powered command center for automotive instructors. 12 integrated tools covering every part of the teaching workflow — from lesson creation to assessment to program management. Start with a free 7-day trial at ShopCommand.app.
                 </p>
-                <a href="mailto:info@elevatedautosolutions.com?subject=ShopCommand%20Educator%20Inquiry" className="btn primary" style={{ marginTop: '24px' }}>
-                  Request a Demo
+                <a href="https://shopcommand.app" target="_blank" rel="noopener noreferrer" className="btn primary" style={{ marginTop: '24px' }}>
+                  Start Free 7-Day Trial
                 </a>
               </div>
               <div style={{

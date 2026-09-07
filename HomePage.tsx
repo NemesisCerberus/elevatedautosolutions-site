@@ -4,9 +4,9 @@ interface HomePageProps {
   navigateToPage: (page: string) => void;
 }
 
-/* Two-tone ShopCommand™: "Shop" in white, "Command" in blue, ™ superscript */
-const ShopCommand = () => (
-  <><span style={{ color: 'var(--text-primary)' }}>Shop</span><span style={{ color: 'var(--primary-blue)' }}>Command</span><sup style={{ fontSize: '0.4em', color: 'var(--text-muted)', verticalAlign: 'super' }}>&trade;</sup></>
+/* Two-tone ElevatEd Nexus product name */
+const ElevatEdNexus = () => (
+  <><span style={{ color: 'var(--text-primary)' }}>Elevat</span><span style={{ color: 'var(--primary-blue)' }}>Ed</span><span style={{ color: 'var(--text-primary)' }}> Nexus</span></>
 );
 
 const triviaImages = [
@@ -106,19 +106,40 @@ const HomePage: React.FC<HomePageProps> = ({ navigateToPage }) => {
             </div>
           </div>
 
-          {/* --- ShopCommand Educator --- */}
+          {/* --- ElevatEd Nexus connected learning platform --- */}
+          <div style={{ marginBottom: '120px' }}>
+            <div className="product-highlight-grid" style={{ marginBottom: '0' }}>
+              <div className="product-text">
+                <div className="badge" style={{ animation: 'none' }}>One Connected Learning Ecosystem</div>
+                <h3 style={{ fontSize: '44px', margin: '16px 0 16px', fontWeight: 900, letterSpacing: '-1.5px', color: 'var(--text-primary)' }}>
+                  <ElevatEdNexus />
+                </h3>
+                <p style={{ fontSize: '18px', color: 'var(--text-secondary)', lineHeight: 1.8 }}>
+                  A connected learning platform built to bring automotive educators, students, and industry teams together. Deliver practical training, build real-world skills, and keep learning moving from the classroom to the shop floor.
+                </p>
+                <a href="https://elevatedlp.com" target="_blank" rel="noopener noreferrer" className="btn primary" style={{ marginTop: '24px' }}>
+                  Explore ElevatEd Nexus
+                </a>
+              </div>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', background: '#ffffff', borderRadius: '24px', boxShadow: 'var(--shadow-soft)', border: '2px solid var(--border-subtle)', overflow: 'hidden', padding: '0' }}>
+                <img src="/ElevatEd Nexus Connected Learning Platform.png" alt="ElevatEd Nexus connected learning platform" style={{ maxWidth: '100%', width: '100%', display: 'block' }} />
+              </div>
+            </div>
+          </div>
+
+          {/* --- ElevatEd Nexus Educator --- */}
           <div style={{ marginBottom: '120px' }}>
             <div className="product-highlight-grid" style={{ marginBottom: '0' }}>
               <div className="product-text">
                 <div className="badge" style={{ animation: 'none' }}>For Educators &amp; Schools</div>
                 <h3 style={{ fontSize: '44px', margin: '16px 0 16px', fontWeight: 900, letterSpacing: '-1.5px', color: 'var(--text-primary)' }}>
-                  <ShopCommand /> Educator
+                  <ElevatEdNexus /> Educator
                 </h3>
                 <p style={{ fontSize: '18px', color: 'var(--text-secondary)', lineHeight: 1.8 }}>
-                  The AI-powered command center for automotive instructors. 12 integrated tools covering every part of the teaching workflow — from lesson creation to assessment to program management. Start with a free 7-day trial at ShopCommand.app.
+                  The AI-powered command center for automotive instructors. 12 integrated tools support every part of the teaching workflow — from lesson creation and assessment to program management. Start your learning journey at ElevatedLP.com.
                 </p>
-                <a href="https://shopcommand.app" target="_blank" rel="noopener noreferrer" className="btn primary" style={{ marginTop: '24px' }}>
-                  Start Free 7-Day Trial
+                <a href="https://elevatedlp.com" target="_blank" rel="noopener noreferrer" className="btn primary" style={{ marginTop: '24px' }}>
+                  Explore Educator Portal
                 </a>
               </div>
               <div style={{
@@ -132,7 +153,7 @@ const HomePage: React.FC<HomePageProps> = ({ navigateToPage }) => {
                 overflow: 'hidden',
                 padding: '0'
               }}>
-                <img src="/ShopCommand Educator.png" alt="ShopCommand Educator Portal logo" style={{ maxWidth: '100%', width: '100%', display: 'block' }} />
+                <img src="/ElevatEd Nexus Educator Portal.png" alt="ElevatEd Nexus Educator Portal" style={{ maxWidth: '100%', width: '100%', display: 'block' }} />
               </div>
             </div>
 
@@ -161,19 +182,40 @@ const HomePage: React.FC<HomePageProps> = ({ navigateToPage }) => {
             </div>
           </div>
 
-          {/* --- ShopCommand Industry --- */}
+          {/* --- ElevatEd Nexus Classroom --- */}
+          <div style={{ marginBottom: '120px' }}>
+            <div className="product-highlight-grid" style={{ marginBottom: '0' }}>
+              <div className="product-text">
+                <div className="badge" style={{ animation: 'none' }}>For Students &amp; Classrooms</div>
+                <h3 style={{ fontSize: '44px', margin: '16px 0 16px', fontWeight: 900, letterSpacing: '-1.5px', color: 'var(--text-primary)' }}>
+                  <ElevatEdNexus /> Classroom
+                </h3>
+                <p style={{ fontSize: '18px', color: 'var(--text-secondary)', lineHeight: 1.8 }}>
+                  Give students a clear path from foundational knowledge to confident, job-ready capability. Interactive lessons, assessments, and AI-supported learning keep every learner engaged and progressing.
+                </p>
+                <a href="https://elevatedlp.com" target="_blank" rel="noopener noreferrer" className="btn primary" style={{ marginTop: '24px' }}>
+                  Explore Classroom Portal
+                </a>
+              </div>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'var(--navy-deepest)', borderRadius: '24px', boxShadow: 'var(--shadow-soft)', border: '2px solid var(--border-subtle)', overflow: 'hidden', padding: '0' }}>
+                <img src="/ElevatEd Nexus Classroom Portal.png" alt="ElevatEd Nexus Classroom Portal" style={{ maxWidth: '100%', width: '100%', display: 'block' }} />
+              </div>
+            </div>
+          </div>
+
+          {/* --- ElevatEd Nexus Industry --- */}
           <div style={{ marginBottom: '120px' }}>
             <div className="product-highlight-grid" style={{ marginBottom: '0' }}>
               <div className="product-text">
                 <div className="badge" style={{ animation: 'none' }}>For Shops &amp; Dealer Groups</div>
                 <h3 style={{ fontSize: '44px', margin: '16px 0 16px', fontWeight: 900, letterSpacing: '-1.5px', color: 'var(--text-primary)' }}>
-                  <ShopCommand /> Industry
+                  <ElevatEdNexus /> Industry
                 </h3>
                 <p style={{ fontSize: '18px', color: 'var(--text-secondary)', lineHeight: 1.8 }}>
                   AI-powered training and onboarding for repair shops, dealer groups, and industry organizations. Get entry-level techs up to speed faster and keep your team sharp with continuous learning.
                 </p>
-                <a href="mailto:info@elevatedautosolutions.com?subject=ShopCommand%20Industry%20Inquiry" className="btn primary" style={{ marginTop: '24px' }}>
-                  Request a Demo
+                <a href="https://elevatedlp.com" target="_blank" rel="noopener noreferrer" className="btn primary" style={{ marginTop: '24px' }}>
+                  Explore Industry Portal
                 </a>
               </div>
               <div style={{
@@ -187,7 +229,7 @@ const HomePage: React.FC<HomePageProps> = ({ navigateToPage }) => {
                 overflow: 'hidden',
                 padding: '0'
               }}>
-                <img src="/ShopCommand Industry Portal.png" alt="ShopCommand Industry Portal logo" style={{ maxWidth: '100%', width: '100%', display: 'block' }} />
+                <img src="/ElevatEd Nexus Industry Portal.png" alt="ElevatEd Nexus Industry Portal" style={{ maxWidth: '100%', width: '100%', display: 'block' }} />
               </div>
             </div>
 
@@ -486,7 +528,7 @@ const HomePage: React.FC<HomePageProps> = ({ navigateToPage }) => {
             </div>
           </div>
           <p style={{ fontSize: '18px', color: 'var(--text-secondary)', lineHeight: 1.8, maxWidth: '800px', marginBottom: '48px' }}>
-            <ShopCommand /> is shaped by the shops that use it every day. Our founding partners committed early — investing their time, feedback, and trust to help us build something that actually works on the shop floor.
+            <ElevatEdNexus /> is shaped by the shops that use it every day. Our founding partners committed early — investing their time, feedback, and trust to help us build something that actually works on the shop floor.
           </p>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '24px' }}>
             {[
@@ -619,12 +661,12 @@ const HomePage: React.FC<HomePageProps> = ({ navigateToPage }) => {
                   padding: '4px 14px',
                   letterSpacing: '1px',
                   textTransform: 'uppercase'
-                }}>ShopCommand&trade; Industry</span>
+                }}>ElevatEd Nexus Industry</span>
               </div>
               {/* Quote body — 4 paragraphs */}
               <div style={{ fontSize: '15px', color: 'var(--text-secondary)', lineHeight: 1.9, fontStyle: 'italic', display: 'flex', flexDirection: 'column', gap: '16px', marginBottom: '28px' }}>
                 <p style={{ margin: 0 }}>
-                  <span style={{ color: 'var(--primary-blue)', fontFamily: 'Georgia, serif', fontSize: '1.4em', lineHeight: 0, verticalAlign: '-0.3em', marginRight: '2px' }}>&ldquo;</span>ShopCommand exceeded my expectations and showed me that AI can be used as a tool rather than a crutch.
+                  <span style={{ color: 'var(--primary-blue)', fontFamily: 'Georgia, serif', fontSize: '1.4em', lineHeight: 0, verticalAlign: '-0.3em', marginRight: '2px' }}>&ldquo;</span>ElevatEd Nexus exceeded my expectations and showed me that AI can be used as a tool rather than a crutch.
                 </p>
                 <p style={{ margin: 0 }}>
                   The learning platform is highly adaptive and gave me a tailored experience based off of my current knowledge in each topic. It is refreshing to go through training without feeling like it is too advanced or not advanced enough. On this platform, it can tell when you need more help or when you already understand a concept so you don't end up wasting your own valuable time. It is also programmed to be very supportive and encouraging which, especially on hard days, is very nice to get that praise that advisors very rarely get.
@@ -663,7 +705,7 @@ const HomePage: React.FC<HomePageProps> = ({ navigateToPage }) => {
                   padding: '4px 14px',
                   letterSpacing: '1px',
                   textTransform: 'uppercase'
-                }}>ShopCommand&trade; Industry</span>
+                }}>ElevatEd Nexus Industry</span>
               </div>
               <div style={{ fontSize: '15px', color: 'var(--text-secondary)', lineHeight: 1.9, fontStyle: 'italic', display: 'flex', flexDirection: 'column', gap: '16px', marginBottom: '28px' }}>
                 <p style={{ margin: 0 }}>
@@ -672,7 +714,7 @@ const HomePage: React.FC<HomePageProps> = ({ navigateToPage }) => {
               </div>
               <div style={{ borderTop: '1px solid var(--border-subtle)', paddingTop: '20px' }}>
                 <p style={{ fontSize: '16px', fontWeight: 800, color: 'var(--text-primary)', margin: '0 0 4px' }}>Devin Mitchell</p>
-                <p style={{ fontSize: '14px', color: 'var(--accent-cyan)', fontWeight: 600, margin: 0 }}>ShopCommand Industry User</p>
+                <p style={{ fontSize: '14px', color: 'var(--accent-cyan)', fontWeight: 600, margin: 0 }}>ElevatEd Nexus Industry User</p>
               </div>
             </div>
 

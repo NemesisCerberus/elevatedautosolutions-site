@@ -18,10 +18,6 @@ const MerchPage: React.FC = () => (
         <p style={{ fontSize: '20px', lineHeight: 1.8, maxWidth: '700px', margin: '24px auto 32px' }}>
           Tools don't fix cars. Technicians do. Celebrate the people moving the trade forward with shirts, hoodies, and mugs made for the shop and classroom.
         </p>
-        <a href="https://elevated-automotive-solutions-llc-shop.fourthwall.com" target="_blank" rel="noopener noreferrer" className="btn primary">
-          Shop Official Merch ↗
-        </a>
-        <p style={{ marginTop: '20px', fontSize: '14px', color: 'var(--text-muted)' }}>You'll browse and check out on our Fourthwall shop.</p>
       </div>
     </section>
     <section style={{ padding: '90px 0', background: 'var(--navy-dark)' }}>
@@ -40,6 +36,10 @@ const MerchPage: React.FC = () => (
           ))}
         </div>
         <p style={{ color: 'var(--text-muted)', fontSize: '14px', marginTop: '24px' }}>Product details, availability, and current prices are on Fourthwall.</p>
+        <div style={{ textAlign: 'center', marginTop: '36px' }}>
+          <a href={shopUrl} target="_blank" rel="noopener noreferrer" className="btn primary">Shop Official Merch ↗</a>
+          <p style={{ marginTop: '20px', fontSize: '14px', color: 'var(--text-muted)' }}>You'll browse and check out on our Fourthwall shop.</p>
+        </div>
       </div>
     </section>
     <section style={{ padding: '80px 0', background: 'var(--navy-base)' }}>

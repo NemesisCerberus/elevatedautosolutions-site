@@ -173,9 +173,17 @@
 
     .hamburger { display: none; }
 
-    @media (max-width: 860px) {
-      .menu { display: none; }
-      .hamburger { display: inline-flex; }
+    @media (max-width: 1100px) {
+      .nav { position: relative; gap: 12px; }
+      .brand { min-width: 0; gap: 10px; }
+      .brand h1 { font-size: 18px; }
+      .brand-logo { height: 50px; }
+      .hamburger { display: inline-flex; flex-direction: column; justify-content: center; gap: 5px; flex-shrink: 0; width: 44px; height: 44px; padding: 10px; border: 1px solid var(--border-subtle); border-radius: 8px; background: var(--navy-card); cursor: pointer; }
+      .hamburger span { display: block; width: 22px; height: 2px; background: var(--text-primary); border-radius: 2px; }
+      .hamburger:focus-visible, .menu a:focus-visible { outline: 2px solid var(--accent-cyan); outline-offset: 3px; }
+      .menu { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; padding: 12px 20px; background: var(--navy-deepest); border: 1px solid var(--border-subtle); border-radius: 0 0 12px 12px; box-shadow: var(--shadow-soft); max-height: calc(100vh - 90px); overflow-y: auto; }
+      .menu.menu-open { display: flex; }
+      .menu a { padding: 12px 0; }
     }
 
     /* ========== BADGE ========== */

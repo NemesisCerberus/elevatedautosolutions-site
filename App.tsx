@@ -7,6 +7,15 @@ import MerchPage from './MerchPage';
 
 const App: React.FC = () => {
   const [currentPage, setCurrentPage] = useState('home');
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  useEffect(() => {
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setMenuOpen(false);
+    };
+    window.addEventListener('keydown', closeOnEscape);
+    return () => window.removeEventListener('keydown', closeOnEscape);
+  }, []);
 
   useEffect(() => {
     const yearSpan = document.getElementById('year');
@@ -24,11 +33,13 @@ const App: React.FC = () => {
   }, []);
 
   const navigateToPage = (page: string) => {
+    setMenuOpen(false);
     setCurrentPage(page);
     window.scrollTo(0, 0);
   };
 
   const navigateToHomeAndScroll = (hash: string) => {
+    setMenuOpen(false);
     if (currentPage !== 'home') {
       setCurrentPage('home');
       setTimeout(() => {
@@ -56,7 +67,10 @@ const App: React.FC = () => {
               <img src={logoSrc} alt="ElevatED Automotive Solutions logo" className="brand-logo" style={{ borderRadius: '10px' }} />
               <h1 aria-label="ElevatEd Automotive Solutions">Elevat<span>Ed</span> Automotive Solutions</h1>
             </a>
-            <nav className="menu" aria-label="Primary">
+            <button type="button" className="hamburger" aria-label={menuOpen ? 'Close menu' : 'Open menu'} aria-expanded={menuOpen} aria-controls="primary-menu" onClick={() => setMenuOpen(open => !open)}>
+              <span></span><span></span><span></span>
+            </button>
+            <nav id="primary-menu" className={`menu${menuOpen ? ' menu-open' : ''}`} aria-label="Primary" onClick={(event) => { if ((event.target as HTMLElement).closest('a')) setMenuOpen(false); }}>
               <a href="#products" onClick={(e) => { e.preventDefault(); navigateToHomeAndScroll('#products'); }}>Products</a>
               <a href="#merch" onClick={(e) => { e.preventDefault(); navigateToPage('merch'); }}>Merch</a>
               <a href="#" onClick={(e) => { e.preventDefault(); navigateToPage('services'); }}>Services</a>
